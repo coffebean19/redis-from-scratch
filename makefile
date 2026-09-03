@@ -16,3 +16,8 @@ CFLAGS= -Wall -Wextra
 6:
 	$(CC) $(CFLAGS) -g ch6/06_client.cpp -o ch6/06_client.out
 	$(CC) $(CFLAGS) -g ch6/06_server.cpp -o ch6/06_server.out
+
+7:                                                          
+	$(CC) $(CFLAGS) -g ch7/07_client.cpp -o ch7/07_client.out 
+	$(CC) $(CFLAGS) -g ch7/07_server.cpp -o ch7/07_server.out 
+
